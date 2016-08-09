@@ -12,10 +12,13 @@ WITH OWNER = postgres
 \q
 ```
 
+```
 git clone https://github.com/okfn-brasil/ISSN-L-Resolver.git
 cd ISSN-L-Resolver
 mkdir issnltables
 ...
+``` 
+
 1. Login and download zip
 2. Check files `unzip --vl ISSN-L-tables.zip`
 3. cd issnltables; `unzip ISSN-L-tables.zip 20160804.ISSN-to-ISSN-L.txt`
