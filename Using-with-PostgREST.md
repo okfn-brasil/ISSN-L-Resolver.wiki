@@ -74,4 +74,5 @@ CREATE VIEW vwint_issn_n2ns AS
          lib.issn_N2Ns_formated( issn ) AS issns 
   FROM lib.issn_l
 ;
+
 ```
