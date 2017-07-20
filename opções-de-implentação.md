@@ -6,6 +6,8 @@ Formas de trabalho com OpenAPI:
 
 3. Definindo endpoints no SQL: no NGINX basta rodar `index.php?$uri`, e o PHP retransmite isso ao SQL. O código de erro é sempre um status HTTP.
 
-O ideal para plug-and-play (sem se preocupar muito com performance) é o *bypass* do NGINX com *bypass* do PHP, opção 3. Fica tudo a centrado num só local, o SQL.
+O ideal para plug-and-play (sem se preocupar muito com performance) é o *bypass* do NGINX com *bypass* do PHP, opção 3. Fica tudo a centrado num só local, o SQL. 
+
+
 
  
