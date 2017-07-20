@@ -35,7 +35,8 @@ $func$
 		IF apiout_defaults->api IS NULL THEM
 			RETRUN erro;
 		END IF;
-		list := (apiout_defaults->api)::text[]
+		SELECT array_agg(x) INTO list FROM json_array_elements(apiout_defaults->api) t(x);
+...
 	END;
 $func$ LANGUAGE PLpgSQL IMMUTABLE;
 
