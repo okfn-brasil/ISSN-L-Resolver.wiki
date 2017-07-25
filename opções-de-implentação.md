@@ -11,9 +11,10 @@ O ideal para plug-and-play (sem se preocupar muito com performance) é o *bypass
 
 ----
 
-lembretes
+Lembretes
 
 * na hora do NodeJS, https://github.com/vitaly-t/pg-promise/wiki/Common-Mistakes
+* old demo-implementation  http://xmlfusion.org/demo/urn-microservice/
 * ...
 
 
